@@ -1,2 +1,2 @@
 # Github_learning
-This is the where i learned github
+This is the where i learned github.
